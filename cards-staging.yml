@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:mysql://mysql-staging:3306/cards_db_staging
+    username: Company_NCS
+    password: naman@123
+
+build:
+  version: 2.0
+
+accounts:
+  message: "Welcome to EazyBank cards related local-staging APIs "
+  contactDetails:
+    name: "John Doe - staging"
+    email: "john@eazybank.com"
+  onCallSupport:
+    - (555) 555-1234
+    - (555) 523-1345

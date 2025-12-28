@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:mysql://mysql-prod:3306/accounts_db_prod
+    username: Company_NCS
+    password: naman@123
+
+build:
+  version: 1.0
+
+accounts:
+  message: "Welcome to EazyBank accounts related local-prod APIs "
+  contactDetails:
+    name: "John Doe - production"
+    email: "john@eazybank.com"
+  onCallSupport:
+    - (555) 555-1234
+    - (555) 523-1345
