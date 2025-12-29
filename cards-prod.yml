@@ -1,8 +1,8 @@
 spring:
   datasource:
-    url: jdbc:mysql://mysql-prod:3306/cards_db_prod
-    username: Company_NCS
-    password: naman@123
+    url: jdbc:mysql://localhost:3306/accounts_db_prod
+    username: root
+    password: Mummy@123
 
 build:
   version: 1.0
